@@ -1,0 +1,61 @@
+# Python cache files
+
+**pycache**/
+*.pyc
+*.pyo
+*.pyd
+
+# Jupyter Notebook checkpoints
+
+.ipynb_checkpoints/
+
+# Virtual environments
+
+venv/
+env/
+ENV/
+
+# System files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Model files
+
+models/
+*.pkl
+*.joblib
+
+# Large dataset files
+
+data/
+*.wav
+
+# Temporary files
+
+*.tmp
+*.temp
+
+# IDE settings
+
+.vscode/
+.idea/
+
+# Python build files
+
+build/
+dist/
+*.egg-info/
+
+# Matplotlib cache
+
+.matplotlib/
+
+# Coverage reports
+
+.coverage
+htmlcov/
